@@ -1,0 +1,3 @@
+El motor de búsqueda indexa documentos rápidamente y ordena los resultados por relevancia.
+La indexación incremental reindexa solo los archivos que cambiaron desde la última vez.
+Cada término guarda sus posiciones para permitir la búsqueda de frases exactas.
